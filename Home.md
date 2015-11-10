@@ -1,6 +1,7 @@
 # GitHub demo
 
 Simple PHP web application written primarily for my job interview purposes.
+
 Uses GitHub API, Latte templates and mardix/Paginator.
 
 ## Features
@@ -11,11 +12,20 @@ Uses GitHub API, Latte templates and mardix/Paginator.
 It speaks to user in czech only.
 
 ## Requirements
-- requires PHP 5.3.2 with PDO and cURL extensions.
+* PHP 5.4+ with PDO and cURL extensions
 
+### composer.json
+
+    "require": {
+      "php": ">= 5.4",
+      "latte/latte": "~2.3.0",
+      "knplabs/github-api": "~1.4",
+      "mardix/paginator": "2.*"    
+    }
+    
 ## Installation
 - clone or download project
-- use 'composer update' in project directory to obtain used libraries
+- use 'composer update' in project directory to obtain necessary libraries
 - set proper database connection values in ./engine/init.php
 - import SQL data from ./dump.sql
 
